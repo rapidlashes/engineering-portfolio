@@ -10,7 +10,7 @@ const CONTENT = {
   // pages: images of each page, made with tools/make_pages.py
   // e.g. pages: ["docs/cv-1.jpg", "docs/cv-2.jpg"]
   documents: [
-    { title: "Curriculum Vitae", note: "Experience and skills", pages: ["docs/cv-1.jpg", "docs/cv-2.jpg"] },
+    { title: "Curriculum Vitae", note: "Experience and skills", pages: ["docs/Resume.pdf"] },
     { title: "Degree Certificate", note: "B.Tech, Mechanical Engineering Technology (2023)", pages: ["docs/degree-1.jpg"] },
   ],
 };

@@ -1,200 +1,542 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ahmed Salim | Automotive technician and mechanical engineering graduate</title>
-<meta name="description" content="Ahmed Salim, Nairobi. Vehicle diagnostics, coding, electrical, engine, transmission and HVAC repair, with a degree in mechanical engineering technology.">
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#e9edee;--white:#fff;--ink:#10252e;--mute:#4a5f68;--petrol:#0d4a5c;--amber:#ffb000;--line:#c5d0d3}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Barlow,system-ui,sans-serif}
-.wrap{max-width:1060px;margin:auto;padding:0 20px}
-a{color:var(--petrol)}
-:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
-h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;line-height:1.1}
-h1{font-size:clamp(3rem,8vw,5.4rem)}
-h2{font-size:2.1rem;margin-bottom:8px}
-h3{font-size:1.4rem}
-.top{background:var(--ink);color:#fff}
-nav{display:flex;flex-wrap:wrap;gap:6px 24px;padding-top:14px;padding-bottom:14px;border-bottom:1px solid #ffffff26}
-nav a{color:#fff;text-decoration:none;font-weight:500}
-nav a:hover{text-decoration:underline}
-.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding-top:56px;padding-bottom:64px}
-.hero p{font-size:1.2rem;color:#c3d3d8;margin-top:18px;max-width:30em}
-.btn{display:inline-block;margin:28px 12px 0 0;padding:12px 22px;background:var(--amber);color:var(--ink);border:2px solid var(--amber);text-decoration:none;font-weight:600}
-.btn.alt{background:none;color:#fff;border-color:#ffffff66}
-.scan{background:#0a1a21;border:10px solid #2b4049;border-radius:22px;padding:8px 0}
-.scan p{font-size:.95rem;margin:0;padding:10px 20px;color:#8fb0ba}
-.scan a{display:flex;justify-content:space-between;gap:12px;padding:12px 20px;color:#fff;text-decoration:none;font:600 1.2rem "Barlow Semi Condensed","Arial Narrow",sans-serif;border-top:1px solid #ffffff1f}
-.scan a::after{content:"›";color:var(--amber)}
-.scan a:hover,.scan a:focus-visible{background:var(--amber);color:var(--ink)}
-.scan a:hover::after,.scan a:focus-visible::after{color:var(--ink)}
-section{padding:60px 0 0;scroll-margin-top:10px}
-.lead{color:var(--mute);max-width:60ch;margin-bottom:26px}
-.sheet{background:var(--white);border:1px solid var(--line)}
-.row{display:grid;grid-template-columns:300px 1fr;gap:6px 32px;padding:22px 24px;border-top:1px solid var(--line);scroll-margin-top:16px}
-.row:first-child{border-top:0}
-.row:target{box-shadow:inset 6px 0 var(--amber)}
-.row p,.row ul{max-width:62ch}
-.row ul{padding-left:18px}
-.when{color:var(--mute);font-size:.95rem}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.box{background:var(--white);border:1px solid var(--line);padding:24px}
-.box h3+p,.box h3~h3{margin-top:8px}
-.box h3~h3{margin-top:18px}
-.doc{text-align:left;font:inherit;color:inherit;cursor:pointer;background:var(--white);border:1px solid var(--line);border-top:6px solid var(--amber);padding:22px}
-.doc:hover{border-color:var(--petrol);border-top-color:var(--amber)}
-.doc span{display:block;margin-top:12px;font-weight:600;color:var(--petrol)}
-dialog{margin:auto;width:min(860px,94vw);height:92vh;border:0;background:var(--ink)}
-dialog::backdrop{background:#10252ecc}
-.bar{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 16px;background:var(--ink);color:#fff}
-.bar button{font:600 1rem Barlow,sans-serif;background:var(--amber);border:0;padding:6px 16px;cursor:pointer}
-#pages{padding:0 12px 12px;user-select:none;-webkit-user-select:none}
-#pages canvas{display:block;width:100%;height:auto;margin-bottom:12px;-webkit-touch-callout:none}
-footer{background:var(--ink);color:#fff;padding:40px 0;margin-top:72px}
-footer a{color:#fff;margin-right:24px}
-@media(max-width:760px){.hero,.row{grid-template-columns:1fr}.hero{padding-top:36px}}
-@media print{body{display:none}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ahmed Salim | Automotive technician and mechanical engineering graduate</title>
+  <meta name="description"
+    content="Ahmed Salim, Nairobi. Vehicle diagnostics, coding, electrical, engine, transmission and HVAC repair, with a degree in mechanical engineering technology.">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --bg: #e9edee;
+      --white: #fff;
+      --ink: #10252e;
+      --mute: #4a5f68;
+      --petrol: #0d4a5c;
+      --amber: #ffb000;
+      --line: #c5d0d3
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto
+      }
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font: 400 1.0625rem/1.6 Barlow, system-ui, sans-serif
+    }
+
+    .wrap {
+      max-width: 1060px;
+      margin: auto;
+      padding: 0 20px
+    }
+
+    a {
+      color: var(--petrol)
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--amber);
+      outline-offset: 3px
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: "Barlow Semi Condensed", "Arial Narrow", sans-serif;
+      line-height: 1.1
+    }
+
+    h1 {
+      font-size: clamp(3rem, 8vw, 5.4rem)
+    }
+
+    h2 {
+      font-size: 2.1rem;
+      margin-bottom: 8px
+    }
+
+    h3 {
+      font-size: 1.4rem
+    }
+
+    .top {
+      background: var(--ink);
+      color: #fff
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 24px;
+      padding-top: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #ffffff26
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500
+    }
+
+    nav a:hover {
+      text-decoration: underline
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 48px;
+      align-items: center;
+      padding-top: 56px;
+      padding-bottom: 64px
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #c3d3d8;
+      margin-top: 18px;
+      max-width: 30em
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 28px 12px 0 0;
+      padding: 12px 22px;
+      background: var(--amber);
+      color: var(--ink);
+      border: 2px solid var(--amber);
+      text-decoration: none;
+      font-weight: 600
+    }
+
+    .btn.alt {
+      background: none;
+      color: #fff;
+      border-color: #ffffff66
+    }
+
+    .scan {
+      background: #0a1a21;
+      border: 10px solid #2b4049;
+      border-radius: 22px;
+      padding: 8px 0
+    }
+
+    .scan p {
+      font-size: .95rem;
+      margin: 0;
+      padding: 10px 20px;
+      color: #8fb0ba
+    }
+
+    .scan a {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 20px;
+      color: #fff;
+      text-decoration: none;
+      font: 600 1.2rem "Barlow Semi Condensed", "Arial Narrow", sans-serif;
+      border-top: 1px solid #ffffff1f
+    }
+
+    .scan a::after {
+      content: "›";
+      color: var(--amber)
+    }
+
+    .scan a:hover,
+    .scan a:focus-visible {
+      background: var(--amber);
+      color: var(--ink)
+    }
+
+    .scan a:hover::after,
+    .scan a:focus-visible::after {
+      color: var(--ink)
+    }
+
+    section {
+      padding: 60px 0 0;
+      scroll-margin-top: 10px
+    }
+
+    .lead {
+      color: var(--mute);
+      max-width: 60ch;
+      margin-bottom: 26px
+    }
+
+    .sheet {
+      background: var(--white);
+      border: 1px solid var(--line)
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 6px 32px;
+      padding: 22px 24px;
+      border-top: 1px solid var(--line);
+      scroll-margin-top: 16px
+    }
+
+    .row:first-child {
+      border-top: 0
+    }
+
+    .row:target {
+      box-shadow: inset 6px 0 var(--amber)
+    }
+
+    .row p,
+    .row ul {
+      max-width: 62ch
+    }
+
+    .row ul {
+      padding-left: 18px
+    }
+
+    .when {
+      color: var(--mute);
+      font-size: .95rem
+    }
+
+    .cols {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px
+    }
+
+    .box {
+      background: var(--white);
+      border: 1px solid var(--line);
+      padding: 24px
+    }
+
+    .box h3+p,
+    .box h3~h3 {
+      margin-top: 8px
+    }
+
+    .box h3~h3 {
+      margin-top: 18px
+    }
+
+    .doc {
+      text-align: left;
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 6px solid var(--amber);
+      padding: 22px
+    }
+
+    .doc:hover {
+      border-color: var(--petrol);
+      border-top-color: var(--amber)
+    }
+
+    .doc span {
+      display: block;
+      margin-top: 12px;
+      font-weight: 600;
+      color: var(--petrol)
+    }
+
+    dialog {
+      margin: auto;
+      width: min(860px, 94vw);
+      height: 92vh;
+      border: 0;
+      background: var(--ink)
+    }
+
+    dialog::backdrop {
+      background: #10252ecc
+    }
+
+    .bar {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 12px 16px;
+      background: var(--ink);
+      color: #fff
+    }
+
+    .bar button {
+      font: 600 1rem Barlow, sans-serif;
+      background: var(--amber);
+      border: 0;
+      padding: 6px 16px;
+      cursor: pointer
+    }
+
+    #pages {
+      padding: 0 12px 12px;
+      user-select: none;
+      -webkit-user-select: none
+    }
+
+    #pages canvas {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-bottom: 12px;
+      -webkit-touch-callout: none
+    }
+
+    footer {
+      background: var(--ink);
+      color: #fff;
+      padding: 40px 0;
+      margin-top: 72px
+    }
+
+    footer a {
+      color: #fff;
+      margin-right: 24px
+    }
+
+    @media(max-width:760px) {
+
+      .hero,
+      .row {
+        grid-template-columns: 1fr
+      }
+
+      .hero {
+        padding-top: 36px
+      }
+    }
+
+    @media print {
+      body {
+        display: none
+      }
+    }
+  </style>
 </head>
+
 <body>
-<div class="top">
-<nav class="wrap" aria-label="Sections">
-  <a href="#skills">Technician skills</a>
-  <a href="#achievements" id="navAch" hidden>Achievements</a>
-  <a href="#management">Parts and inventory</a>
-  <a href="#experience">Experience</a>
-  <a href="#documents">CV and certificates</a>
-  <a href="#contact">Contact</a>
-</nav>
-<header class="wrap hero">
-  <div>
-    <h1>Ahmed Salim</h1>
-    <p>Automotive technician with a degree in mechanical engineering technology. I find the fault, fix it and keep the vehicle serviced. Based in Nairobi.</p>
-    <a class="btn" href="#documents">View my CV</a><a class="btn alt" href="#contact">Contact me</a>
+  <div class="top">
+    <nav class="wrap" aria-label="Sections">
+      <a href="#skills">Technician skills</a>
+      <a href="#achievements" id="navAch" hidden>Achievements</a>
+      <a href="#management">Parts and inventory</a>
+      <a href="#experience">Experience</a>
+      <a href="#documents">CV and certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <header class="wrap hero">
+      <div>
+        <h1>Ahmed Salim</h1>
+        <p>Automotive technician with a degree in mechanical engineering technology. I find the fault, fix it and keep
+          the vehicle serviced. Based in Nairobi.</p>
+        <a class="btn" href="#documents">View my CV</a><a class="btn alt" href="#contact">Contact me</a>
+      </div>
+      <div class="scan">
+        <p>Select a system to see what I do</p>
+        <a href="#diagnostics">Vehicle diagnostics</a>
+        <a href="#coding">Coding and adaptations</a>
+        <a href="#electrical">Electrical repairs</a>
+        <a href="#powertrain">Engine and transmission</a>
+        <a href="#hvac">HVAC</a>
+        <a href="#service">Service maintenance</a>
+      </div>
+    </header>
   </div>
-  <div class="scan">
-    <p>Select a system to see what I do</p>
-    <a href="#diagnostics">Vehicle diagnostics</a>
-    <a href="#coding">Coding and adaptations</a>
-    <a href="#electrical">Electrical repairs</a>
-    <a href="#powertrain">Engine and transmission</a>
-    <a href="#hvac">HVAC</a>
-    <a href="#service">Service maintenance</a>
-  </div>
-</header>
-</div>
 
-<main class="wrap">
-<section id="skills">
-  <h2>Automotive technician skills</h2>
-  <p class="lead">From first inspection to final check.</p>
-  <div class="sheet">
-    <div class="row" id="diagnostics"><h3>Vehicle diagnostics</h3><p>Reading fault codes and live data, testing the suspect system and confirming the root cause before replacing parts.</p></div>
-    <div class="row" id="coding"><h3>Advanced diagnostics: vehicle coding and adaptations</h3><p>Coding control modules and carrying out adaptations so that replaced or reset components work correctly with the vehicle.</p></div>
-    <div class="row" id="electrical"><h3>Electrical repairs</h3><p>Tracing and repairing faults in wiring, connectors, sensors and electrical components.</p></div>
-    <div class="row" id="powertrain"><h3>Engine and transmission repairs</h3><p>Diagnosing mechanical faults, then repairing or replacing engine and transmission components.</p></div>
-    <div class="row" id="hvac"><h3>HVAC repairs</h3><p>Fault-finding and repair of heating, ventilation and air conditioning systems.</p></div>
-    <div class="row" id="service"><h3>Service maintenance</h3><p>Scheduled servicing, inspections and replacement of worn parts, with accurate service records.</p></div>
-  </div>
-</section>
+  <main class="wrap">
+    <section id="skills">
+      <h2>Automotive technician skills</h2>
+      <p class="lead">From first inspection to final check.</p>
+      <div class="sheet">
+        <div class="row" id="diagnostics">
+          <h3>Vehicle diagnostics</h3>
+          <p>Reading fault codes and live data, testing the suspect system and confirming the root cause before
+            replacing parts.</p>
+        </div>
+        <div class="row" id="coding">
+          <h3>Advanced diagnostics: vehicle coding and adaptations</h3>
+          <p>Coding control modules and carrying out adaptations so that replaced or reset components work correctly
+            with the vehicle.</p>
+        </div>
+        <div class="row" id="electrical">
+          <h3>Electrical repairs</h3>
+          <p>Tracing and repairing faults in wiring, connectors, sensors and electrical components.</p>
+        </div>
+        <div class="row" id="powertrain">
+          <h3>Engine and transmission repairs</h3>
+          <p>Diagnosing mechanical faults, then repairing or replacing engine and transmission components.</p>
+        </div>
+        <div class="row" id="hvac">
+          <h3>HVAC repairs</h3>
+          <p>Fault-finding and repair of heating, ventilation and air conditioning systems.</p>
+        </div>
+        <div class="row" id="service">
+          <h3>Service maintenance</h3>
+          <p>Scheduled servicing, inspections and replacement of worn parts, with accurate service records.</p>
+        </div>
+      </div>
+    </section>
 
-<section id="achievements" hidden>
-  <h2>Workshop achievements</h2>
-  <div class="sheet" id="achList"></div>
-</section>
+    <section id="achievements" hidden>
+      <h2>Workshop achievements</h2>
+      <div class="sheet" id="achList"></div>
+    </section>
 
-<section id="management">
-  <h2>Parts, management and people skills</h2>
-  <div class="cols">
-    <div class="box">
-      <h3>Inventory management</h3><p>Tracking stock and keeping records accurate so the parts a job needs are there.</p>
-      <h3>Spare parts sourcing</h3><p>Identifying the right part for the vehicle and finding a supplier for it.</p>
+    <section id="management">
+      <h2>Parts, management and people skills</h2>
+      <div class="cols">
+        <div class="box">
+          <h3>Inventory management</h3>
+          <p>Tracking stock and keeping records accurate so the parts a job needs are there.</p>
+          <h3>Spare parts sourcing</h3>
+          <p>Identifying the right part for the vehicle and finding a supplier for it.</p>
+        </div>
+        <div class="box">
+          <h3>Manual dexterity</h3>
+          <p>Precise, controlled hand work on clips, connectors and fasteners, including in tight spaces.</p>
+          <h3>Communication</h3>
+          <p>Explaining faults and repair options clearly to customers and teammates.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience and education</h2>
+      <div class="sheet">
+        <div class="row">
+          <div>
+            <h3>Automotive Technician</h3>
+            <div class="when">Servisus Ltd, Jan 2023 to May 2026</div>
+          </div>
+          <ul>
+            <li>Vehicle inspections, diagnostics, maintenance and mechanical repairs</li>
+            <li>Servicing and replacement of faulty components</li>
+            <li>Working from technical manuals, service specifications and engineering drawings</li>
+            <li>Service records and workshop safety standards</li>
+          </ul>
+        </div>
+        <div class="row">
+          <div>
+            <h3>Data Analyst</h3>
+            <div class="when">Data Science East Africa, Jan 2026 to present</div>
+          </div>
+          <p>Cleaning and organising raw data, then turning it into Power BI dashboards.</p>
+        </div>
+        <div class="row">
+          <div>
+            <h3>B.Tech, Mechanical Engineering Technology</h3>
+            <div class="when">Technical University of Kenya, 2023</div>
+          </div>
+          <p>Second Class Honours (Upper Division).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="extra">
+      <h2>Additional skills for engineering problems</h2>
+      <div class="cols">
+        <div class="box">
+          <h3>Engineering design</h3>
+          <p>AutoCAD and SolidWorks: 2D drafting, 3D modelling and reading engineering drawings.</p>
+        </div>
+        <div class="box">
+          <h3>Data analysis</h3>
+          <p>Excel, SQL, Python and Power BI, used to spot patterns and support technical decisions. <a
+              href="https://github.com/rapidlashes">See my GitHub</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="documents">
+      <h2>CV and certificates</h2>
+      <p class="lead">Open a document to read it here.</p>
+      <div class="cols" id="docList"></div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p id="links"><a href="https://wa.me/254798059879">whatsapp</a></p>
     </div>
-    <div class="box">
-      <h3>Manual dexterity</h3><p>Precise, controlled hand work on clips, connectors and fasteners, including in tight spaces.</p>
-      <h3>Communication</h3><p>Explaining faults and repair options clearly to customers and teammates.</p>
+  </footer>
+
+  <dialog id="viewer" aria-labelledby="vTitle">
+    <div class="bar"><strong id="vTitle"></strong>
+      <form method="dialog"><button>Close</button></form>
     </div>
-  </div>
-</section>
+    <div id="pages"></div>
+  </dialog>
 
-<section id="experience">
-  <h2>Experience and education</h2>
-  <div class="sheet">
-    <div class="row"><div><h3>Automotive Technician</h3><div class="when">Servisus Ltd, Jan 2023 to May 2026</div></div>
-      <ul><li>Vehicle inspections, diagnostics, maintenance and mechanical repairs</li><li>Servicing and replacement of faulty components</li><li>Working from technical manuals, service specifications and engineering drawings</li><li>Service records and workshop safety standards</li></ul></div>
-    <div class="row"><div><h3>Data Analyst</h3><div class="when">Data Science East Africa, Jan 2026 to present</div></div>
-      <p>Cleaning and organising raw data, then turning it into Power BI dashboards.</p></div>
-    <div class="row"><div><h3>B.Tech, Mechanical Engineering Technology</h3><div class="when">Technical University of Kenya, 2023</div></div>
-      <p>Second Class Honours (Upper Division).</p></div>
-  </div>
-</section>
+  <script src="content.js"></script>
+  <script>
+    const $ = id => document.getElementById(id);
+    const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
 
-<section id="extra">
-  <h2>Additional skills for engineering problems</h2>
-  <div class="cols">
-    <div class="box"><h3>Engineering design</h3><p>AutoCAD and SolidWorks: 2D drafting, 3D modelling and reading engineering drawings.</p></div>
-    <div class="box"><h3>Data analysis</h3><p>Excel, SQL, Python and Power BI, used to spot patterns and support technical decisions. <a href="https://github.com/rapidlashes">See my GitHub</a></p></div>
-  </div>
-</section>
+    CONTENT.achievements.forEach(a => {
+      $("achievements").hidden = $("navAch").hidden = false;
+      const row = el("div", "", "row"), head = el("div");
+      head.append(el("h3", a.title), el("div", a.when, "when"));
+      row.append(head, el("p", a.detail));
+      $("achList").append(row);
+    });
 
-<section id="documents">
-  <h2>CV and certificates</h2>
-  <p class="lead">Open a document to read it here.</p>
-  <div class="cols" id="docList"></div>
-</section>
-</main>
+    CONTENT.documents.forEach(d => {
+      const b = el("button", "", "doc");
+      b.type = "button";
+      b.append(el("h3", d.title), el("div", d.note), el("span", "View document"));
+      b.onclick = () => {
+        $("vTitle").textContent = d.title;
+        $("pages").replaceChildren(...d.pages.map((src, i) => {
+          const canvas = el("canvas"), img = new Image();
+          canvas.setAttribute("role", "img");
+          canvas.setAttribute("aria-label", d.title + ", page " + (i + 1));
+          img.onload = () => { canvas.width = img.width; canvas.height = img.height; canvas.getContext("2d").drawImage(img, 0, 0); };
+          img.src = src;
+          return canvas;
+        }));
+        $("viewer").showModal();
+      };
+      $("docList").append(b);
+    });
+    $("pages").addEventListener("contextmenu", e => e.preventDefault());
 
-<footer id="contact"><div class="wrap">
-  <h2>Contact</h2>
-  <p id="links"><a href="https://github.com/rapidlashes">GitHub</a></p>
-</div></footer>
-
-<dialog id="viewer" aria-labelledby="vTitle">
-  <div class="bar"><strong id="vTitle"></strong><form method="dialog"><button>Close</button></form></div>
-  <div id="pages"></div>
-</dialog>
-
-<script src="content.js"></script>
-<script>
-const $ = id => document.getElementById(id);
-const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
-
-CONTENT.achievements.forEach(a => {
-  $("achievements").hidden = $("navAch").hidden = false;
-  const row = el("div", "", "row"), head = el("div");
-  head.append(el("h3", a.title), el("div", a.when, "when"));
-  row.append(head, el("p", a.detail));
-  $("achList").append(row);
-});
-
-CONTENT.documents.forEach(d => {
-  const b = el("button", "", "doc");
-  b.type = "button";
-  b.append(el("h3", d.title), el("div", d.note), el("span", "View document"));
-  b.onclick = () => {
-    $("vTitle").textContent = d.title;
-    $("pages").replaceChildren(...d.pages.map((src, i) => {
-      const canvas = el("canvas"), img = new Image();
-      canvas.setAttribute("role", "img");
-      canvas.setAttribute("aria-label", d.title + ", page " + (i + 1));
-      img.onload = () => { canvas.width = img.width; canvas.height = img.height; canvas.getContext("2d").drawImage(img, 0, 0); };
-      img.src = src;
-      return canvas;
-    }));
-    $("viewer").showModal();
-  };
-  $("docList").append(b);
-});
-$("pages").addEventListener("contextmenu", e => e.preventDefault());
-
-const link = (href, text) => { const a = el("a", text); a.href = href; $("links").append(a); };
-if (CONTENT.email) link("mailto:" + CONTENT.email, CONTENT.email);
-if (CONTENT.linkedin) link(CONTENT.linkedin, "LinkedIn");
-</script>
+    const link = (href, text) => { const a = el("a", text); a.href = href; $("links").append(a); };
+    if (CONTENT.email) link("mailto:" + CONTENT.email, CONTENT.email);
+    if (CONTENT.linkedin) link(CONTENT.linkedin, "LinkedIn");
+  </script>
 </body>
+
 </html>
